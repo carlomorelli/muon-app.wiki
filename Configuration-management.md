@@ -15,6 +15,7 @@ The following Env variables need to be configured altogether to inject configura
 * `DB_NAME`
 * `DB_USERNAME`
 * `DB_PASSWORD`
+
 The first parameter `DB_TYPE` must have value either as `postgres-simple` or as `postgres-hikari`: the first choice indicates to use Postgres barebone JDBC driver, the second will pair Postgres with Hikari connection pool; any other values will default in using the testing database H2.
 
 ## File based configuration
