@@ -1,5 +1,3 @@
-# Setting up PostgreSQL
-
 The application has been tested with PostgreSQL version 9.4, 9.5, 9.6 on various combination with both Windows and Linux platforms. Following an example on how to configure the database installation.
 
 ## Step 1: Install database server on Linux
